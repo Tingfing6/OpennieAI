@@ -1,0 +1,8 @@
+{
+  "name": "Opennie - Intelligent Bookkeeping",
+  "description": "A stunning modern personal finance management application with AI analysis, asset tracking, and Notion-style design.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
